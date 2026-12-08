@@ -3,7 +3,7 @@
 **Final-year engineering student in Computer Science – Data & AI at EMSI Casablanca.**
 I build end-to-end AI and data projects: from data pipelines and models to the apps that use them.
 
-🔎 **Looking for an end-of-studies internship (PFE)** in Data Science, AI or Data Engineering.
+🔎 **Looking forward to working on new projects** in Data Science, AI or Data Engineering.
 📫 **Contact:** [Benchakroun.Imane@outlook.com](mailto:Benchakroun.Imane@outlook.com)
 
 - 🤖 **AI:** RAG, agentic AI (LangChain, LangGraph, MCP), LLMs, NLP, deep learning
@@ -16,15 +16,12 @@ I build end-to-end AI and data projects: from data pipelines and models to the a
 Built an intelligent search engine that lets employees query internal documentation in natural language.
 *BERT · RAG · LLM · LangChain · Ollama · vector database*
 
-## Featured projects
+**Web Development Intern · Oriental Group, Marrakech** (Aug 2025)
+Audited, optimised and redesigned the Viva Cosmetic e-shop.
+*WordPress · WooCommerce · Elementor · PHP · HTML/CSS · MySQL · UML*
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**MedicApp**](https://github.com/imo-ne/medicapp-pneumonia) | Mobile app that detects pneumonia on chest X-rays, with Grad-CAM explanations | TensorFlow, FastAPI, Node.js, React Native |
-| [**Jumia Data Pipeline**](https://github.com/imo-ne/jumia-data-pipeline) | Web scraping → Medallion data lake → star schema → Power BI, orchestrated in Docker | Airflow, MinIO, PostgreSQL, Power BI |
-| [**MovieGraph**](https://github.com/imo-ne/MovieGraph) | Graph-based movie recommendations with collaborative filtering on MovieLens | Neo4j, Cypher, Laravel, React |
-| [**AlexaInsights**](https://github.com/imo-ne/AlexaInsights) | Sentiment analysis of customer reviews, with an owner dashboard and automated PDF reports | NLTK, XGBoost, Flask |
-| [**Medical Multi-Agent**](https://github.com/imo-ne/Medical_multiagent) | Multi-agent medical assistant | LangGraph, MCP, Streamlit |
+**Network Intern · IP2S, Casablanca** (Jul 2023)
+Took part in installing and commissioning a physical middleware in a network environment.
 
 ## Tech stack
 
